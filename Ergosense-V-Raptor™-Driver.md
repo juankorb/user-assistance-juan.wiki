@@ -30,13 +30,13 @@ C -- MQTT --> D
 D --> E(Ergosense V-Raptor Driver)
 ```
 
-## Ergosense V-Raptor™ Driver (Direct)
+## Ergosense V-Raptor™ Driver Overview
 The Ergosense driver supports 3 devices, the abacus, doc and pebble. These devices performs three functions: 
 Counting people, measuring environmental conditions, and communications. The data is received via mqtt from the devices to the IoT.nxt MQTT Broker.
 
 ![Ergosense Data Flow](https://github.com/juankorb/user-assistance-juan/blob/main/Ergosense.png)
 
-
+## Ergosense V-Raptor™ Driver (Direct)
 ### Sample Data:
     080310E9B5FEEAA382131A080887ACA08B0648011A08088BACA08B0648011A080897ACA
 > The above hex string will be decoded by using the ProtoBuff library in the driver
