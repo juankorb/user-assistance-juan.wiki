@@ -1,15 +1,5 @@
 # Ergosense Telemetry Interface
 
-{: .no_toc }
-<details  open  markdown="block">
-<summary>
-Table of contents
-</summary>
-{: .text-delta }
-1. TOC
-{:toc}
-</details>
-
 ## Ergosense Device Overview
 ### Abacus
 The Abacus performs three functions: Counting people, measuring environmental conditions, and communication.
@@ -44,9 +34,7 @@ D --> E(Ergosense V-Raptor Driver)
 The Ergosense driver supports 3 devices, the abacus, doc and pebble. These devices performs three functions: 
 Counting people, measuring environmental conditions, and communications. The data is received via mqtt from the devices to the IoT.nxt MQTT Broker.
 
-![Driver Details](\assets\images\walkthrough-guides\teltonika\image1_deviceselection.png)
-{: .text-center }
-{% include image-caption.html caption="Ergosense V-Raptor™ Driver" number=1%}
+![Ergosense Data Flow](https://github.com/juankorb/user-assistance-juan/blob/main/Ergosense.png)
 
 
 ### Sample Data:
